@@ -3,7 +3,7 @@
 
 package:
   name: r-caretensemble
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f2987ae8b1ddf160da99d8ed2d708ef533b2ead243ee8b2ae25a6e67a032255d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
